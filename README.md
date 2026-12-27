@@ -1,59 +1,82 @@
-# Nirakar Jena
+<a href="https://nirakar24.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.webp">
+    <img src="assets/banner-dark.webp" width="100%" alt="Nirakar Jena, software engineer. Full-stack and AI software, open and running. Beside it, windows showing RepoScope, LogLens and Rika.">
+  </picture>
+</a>
 
-I'm a software engineer. I build full-stack and AI software, and lately I've been learning electronics too.
+<h3 align="center">
+  <a href="https://nirakar24.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/nirakar-jena-ab12b518b/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:nirakarjena249@gmail.com">Email</a>
+</h3>
 
-[Portfolio](https://nirakar24.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nirakar-jena-ab12b518b/) · [Email](mailto:nirakarjena249@gmail.com)
-
-## What I've been building
+<br>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/nirakar24/RepoScope"><img src="assets/reposcope.webp" alt="RepoScope answering two questions about its own code, each with the files it used"></a>
-      <h3><a href="https://github.com/nirakar24/RepoScope">RepoScope</a></h3>
-      <p>Ask a codebase a question in plain English and get an answer that names the files it came from. It can run fully offline with a small local model.</p>
-      <p><sub>Python, BM25, embeddings, local models</sub></p>
+      <a href="https://nirakar24.vercel.app/work/reposcope"><img src="assets/card-reposcope.webp" alt="RepoScope answering two questions about its own code, each with the files it used"></a>
+      <p>Ask a codebase a question in plain English and get an answer that names the files it came from. It can run fully offline.</p>
+      <p><a href="https://nirakar24.vercel.app/work/reposcope"><b>Case study</b></a> · <a href="https://github.com/nirakar24/RepoScope">Code</a> · <a href="https://pypi.org/project/repointel/">PyPI</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/nirakar24/Loglens"><img src="assets/loglens.webp" alt="LogLens showing system logs in a table, with the details of the selected line beside it"></a>
-      <h3><a href="https://github.com/nirakar24/Loglens">LogLens</a></h3>
-      <p>A Linux log viewer for the terminal. Think of Windows Event Viewer, for systemd. It's <a href="https://aur.archlinux.org/packages/loglens">on the AUR</a>.</p>
-      <p><sub>Python, Textual, systemd journal</sub></p>
+      <a href="https://nirakar24.vercel.app/work/translations"><img src="assets/card-translations.webp" alt="The translation dashboard, with two missing words marked in red"></a>
+      <p>One home for an app's text in every language. When a word is missing, the app gets the default language instead of a blank.</p>
+      <p><a href="https://nirakar24.vercel.app/work/translations"><b>Case study</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/rika.webp" alt="Rika, a small black desk device with a pixel-art screen and a knob">
-      <h3>Rika</h3>
-      <p>My first electronics build: a desk companion that answers phone calls, shows messages, controls music and has opinions when my code breaks.</p>
-      <p><sub>Raspberry Pi Pico W, MicroPython, Bluetooth LE, C#, OpenSCAD</sub></p>
+      <a href="https://nirakar24.vercel.app/work/rika"><img src="assets/card-rika.webp" alt="Rika, a small black desk device with a pixel-art screen and a knob"></a>
+      <p>My first electronics build: a desk companion that answers calls, controls music and has opinions when my code breaks.</p>
+      <p><a href="https://nirakar24.vercel.app/work/rika"><b>Case study</b></a> · <a href="https://github.com/nirakar24/Rika">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/nirakar24/PanelPath">PanelPath</a></h3>
-      <p>Helps new Marvel readers find a starting point, follow the right order and keep their place. <a href="https://panelpath.onrender.com">Try it live</a> (the first visit can take a minute to wake up).</p>
-      <p><sub>React 19, TypeScript, Express 5, PostgreSQL</sub></p>
-      <h3><a href="https://github.com/nirakar24/TimeGuard">TimeGuard</a></h3>
-      <p>A command-line tool for awkward time problems: time zones, clock changes, leap seconds and log timestamps that run backwards.</p>
-      <p><sub>Go, Cobra</sub></p>
+      <a href="https://nirakar24.vercel.app/work/loglens"><img src="assets/card-loglens.webp" alt="LogLens showing system logs in a table, with the details of the selected line beside it"></a>
+      <p>A Linux log viewer for the terminal. Think of Windows Event Viewer, for systemd.</p>
+      <p><a href="https://nirakar24.vercel.app/work/loglens"><b>Case study</b></a> · <a href="https://github.com/nirakar24/Loglens">Code</a> · <a href="https://aur.archlinux.org/packages/loglens">AUR</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nirakar24.vercel.app/work/chesssaga"><img src="assets/card-chesssaga.webp" alt="A ChessSaga lesson paused at a puzzle, with a chess board beside the video"></a>
+      <p>A chess academy's website and learning platform, built for a client. Lessons stop for a puzzle, and your move decides what plays next.</p>
+      <p><a href="https://nirakar24.vercel.app/work/chesssaga"><b>Case study</b></a> · <a href="https://www.chesssaga.com">Live site</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nirakar24.vercel.app/work/timeguard"><img src="assets/card-timeguard.webp" alt="TimeGuard's output for three commands"></a>
+      <p>A command-line tool for awkward time problems: time zones, clock changes, leap seconds and logs that run backwards.</p>
+      <p><a href="https://nirakar24.vercel.app/work/timeguard"><b>Case study</b></a> · <a href="https://github.com/nirakar24/TimeGuard">Code</a></p>
     </td>
   </tr>
 </table>
 
-## Client work
+<details>
+<summary><b>More projects</b></summary>
+<br>
 
-- [ChessSaga](https://www.chesssaga.com): a chess academy's website and learning platform. Its video lessons stop for a puzzle, and the student's move decides what plays next.
-- [CreatorSaga](https://thecreatorsaga.com): a website for a content production agency.
+- [PanelPath](https://github.com/nirakar24/PanelPath) helps new Marvel readers find a starting point and keep their place. [Try it live](https://panelpath.onrender.com); the first visit can take a minute.
+- [Warehouse management API](https://github.com/nirakar24/Warehouse_Management_System_API) forecasts sales and suggests where to store each product. Runner-up at Logithon 2024.
+- [CreatorSaga](https://thecreatorsaga.com) is a website I built for a content production agency.
+- [Django Essentials](https://github.com/nirakar24/learn_Django) is material I wrote for students building their first web app.
+- [Pixio](https://github.com/nirakar24/Pixio) is an image editor that can remove a background and read the text in a picture. One of my first projects.
 
-## Also here
+</details>
 
-- [Warehouse management API](https://github.com/nirakar24/Warehouse_Management_System_API): forecasts sales and suggests where to store each product. Runner-up at Logithon 2024.
-- [Django Essentials](https://github.com/nirakar24/learn_Django): material I wrote for students building their first web app.
-- [Pixio](https://github.com/nirakar24/Pixio): an image editor that can remove a background and read the text in a picture. One of my first projects.
+### What I work with
 
-## What I work with
+| | |
+|---|---|
+| **Languages** | C#, Python, TypeScript, JavaScript, Java |
+| **Front end** | React, Next.js, Tailwind |
+| **Back end** | .NET, Express, Django, Flask, RabbitMQ |
+| **Data and AI** | PostgreSQL, MySQL, MongoDB, retrieval, embeddings, Claude, Gemini and OpenAI APIs |
+| **Running it** | Docker, Kubernetes, AWS, Git |
 
-**Languages** C#, Python, TypeScript, JavaScript, Java<br>
-**Front end** React, Next.js, Tailwind<br>
-**Back end** .NET, Express, Django, Flask, RabbitMQ<br>
-**Data and AI** PostgreSQL, MySQL, MongoDB, retrieval, embeddings, Claude, Gemini and OpenAI APIs<br>
-**Running it** Docker, Kubernetes, AWS, Git
+### A snake eating my commits
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nirakar24/nirakar24/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/nirakar24/nirakar24/output/github-snake.svg" width="100%" alt="A snake moving across my GitHub contribution graph and eating the squares">
+</picture>

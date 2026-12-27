@@ -1,106 +1,59 @@
-<!-- Profile Typing Banner -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=AI+%26+Data+Science+Engineer;Python+%7C+Java+%7C+Full-Stack+Developer;Freelancer+%7C+ML+Explorer+%7C+API+Builder;Let's+Build+Something+Awesome+Together!&center=true&width=1000&height=60&color=F78C6C&size=24" />
-</p>
+# Nirakar Jena
 
-<h1 align="center">Hi there, I'm Nirakar Jena 👋</h1>
-<p align="center">
-  🚀 Artificial Intelligence & Data Science Engineer <br/>
-  💡 Building intelligent systems, smart APIs, and elegant UIs.
-</p>
+I'm a software engineer. I build full-stack and AI software, and lately I've been learning electronics too.
 
-<p align="center">
-  <a href="https://github.com/nirakar24"><img src="https://img.shields.io/github/followers/nirakar24?label=Follow&style=social" /></a>
-  <a href="https://github.com/nirakar24?tab=repositories"><img src="https://img.shields.io/github/stars/nirakar24?label=Stars&style=social" /></a>
-</p>
+[Portfolio](https://nirakar24.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nirakar-jena-ab12b518b/) · [Email](mailto:nirakarjena249@gmail.com)
 
-## 🚀 Featured Projects
+## What I've been building
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/nirakar24/InsightSync2.0">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirakar24&repo=InsightSync2.0&theme=radical" />
-      </a>
-      <p>🔧 A complete CRM solution with churn prediction, charts, and customer lifecycle intelligence.</p>
+      <a href="https://github.com/nirakar24/RepoScope"><img src="assets/reposcope.webp" alt="RepoScope answering two questions about its own code, each with the files it used"></a>
+      <h3><a href="https://github.com/nirakar24/RepoScope">RepoScope</a></h3>
+      <p>Ask a codebase a question in plain English and get an answer that names the files it came from. It can run fully offline with a small local model.</p>
+      <p><sub>Python, BM25, embeddings, local models</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/nirakar24/Flixio_Recommendation_System">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirakar24&repo=Flixio_Recommendation_System&theme=radical" />
-      </a>
-      <p>🎞️ A movie recommendation system using content-based filtering & cosine similarity.</p>
+      <a href="https://github.com/nirakar24/Loglens"><img src="assets/loglens.webp" alt="LogLens showing system logs in a table, with the details of the selected line beside it"></a>
+      <h3><a href="https://github.com/nirakar24/Loglens">LogLens</a></h3>
+      <p>A Linux log viewer for the terminal. Think of Windows Event Viewer, for systemd. It's <a href="https://aur.archlinux.org/packages/loglens">on the AUR</a>.</p>
+      <p><sub>Python, Textual, systemd journal</sub></p>
     </td>
   </tr>
   <tr>
-    <td valign="top">
-      <a href="https://github.com/nirakar24/chess_review">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirakar24&repo=chess_review&theme=radical" />
-      </a>
-      <p>♜ React + TypeScript-based tool for chess match analysis powered by Lichess/Chess.com APIs.</p>
+    <td width="50%" valign="top">
+      <img src="assets/rika.webp" alt="Rika, a small black desk device with a pixel-art screen and a knob">
+      <h3>Rika</h3>
+      <p>My first electronics build: a desk companion that answers phone calls, shows messages, controls music and has opinions when my code breaks.</p>
+      <p><sub>Raspberry Pi Pico W, MicroPython, Bluetooth LE, C#, OpenSCAD</sub></p>
     </td>
-    <td valign="top">
-      <a href="https://github.com/nirakar24/Warehouse_Management_System_API">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirakar24&repo=Warehouse_Management_System_API&theme=radical" />
-      </a>
-      <p>📦 A FastAPI + PostgreSQL backend for managing inventory, orders, and logistics.</p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/nirakar24/PanelPath">PanelPath</a></h3>
+      <p>Helps new Marvel readers find a starting point, follow the right order and keep their place. <a href="https://panelpath.onrender.com">Try it live</a> (the first visit can take a minute to wake up).</p>
+      <p><sub>React 19, TypeScript, Express 5, PostgreSQL</sub></p>
+      <h3><a href="https://github.com/nirakar24/TimeGuard">TimeGuard</a></h3>
+      <p>A command-line tool for awkward time problems: time zones, clock changes, leap seconds and log timestamps that run backwards.</p>
+      <p><sub>Go, Cobra</sub></p>
     </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://github.com/nirakar24/pubmed_llm_api">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirakar24&repo=pubmed_llm_api&theme=radical" />
-      </a>
-      <p>🧠 LLM-powered API that summarizes PubMed articles using LangChain & scientific embeddings.</p>
-    </td>
-    <td valign="top">
-      <a href="https://github.com/nirakar24/Pixio">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirakar24&repo=Pixio&theme=radical" />
-      </a>
-      <p>🎨 A creative image gallery built with clean animations and minimalist UI.</p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://github.com/nirakar24/MediaPlayer">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=nirakar24&repo=MediaPlayer&theme=radical" />
-      </a>
-      <p>🎧 A Java-based desktop media player with intuitive controls and local playback.</p>
-    </td>
-    <td></td>
   </tr>
 </table>
 
----
+## Client work
 
-## 🛠️ Tech Stack
+- [ChessSaga](https://www.chesssaga.com): a chess academy's website and learning platform. Its video lessons stop for a puzzle, and the student's move decides what plays next.
+- [CreatorSaga](https://thecreatorsaga.com): a website for a content production agency.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js,ts,react,tailwind,nextjs,flask,fastapi,postgres,mysql,git,vercel" />
-</p>
+## Also here
 
----
+- [Warehouse management API](https://github.com/nirakar24/Warehouse_Management_System_API): forecasts sales and suggests where to store each product. Runner-up at Logithon 2024.
+- [Django Essentials](https://github.com/nirakar24/learn_Django): material I wrote for students building their first web app.
+- [Pixio](https://github.com/nirakar24/Pixio): an image editor that can remove a background and read the text in a picture. One of my first projects.
 
-## 🐍 Contribution Snake
+## What I work with
 
-<p align="center">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nirakar24/nirakar24/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nirakar24/nirakar24/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/nirakar24/nirakar24/output/github-snake.svg" />
-</picture>
-</p>
-
----
-
-## 📬 Let's Connect
-
-- 📍 From India 🇮🇳  
-- 🤝 Open to collaborations & freelance projects  
-- 📧 Email me: [nirakarjena249@gmail.com](mailto:nirakarjena249@gmail.com)
-- 🔗 LinkedIn: [nirakar-jena](https://www.linkedin.com/in/nirakar-jena-ab12b518b/)  
-- 🌐 GitHub: [@nirakar24](https://github.com/nirakar24)
-- 🌎 Website: [nirakar24.vercel.app](https://nirakar24.vercel.app)
-
----
-
-⭐ *If you like what I do, support my work by starring a project or following me!*
+**Languages** C#, Python, TypeScript, JavaScript, Java<br>
+**Front end** React, Next.js, Tailwind<br>
+**Back end** .NET, Express, Django, Flask, RabbitMQ<br>
+**Data and AI** PostgreSQL, MySQL, MongoDB, retrieval, embeddings, Claude, Gemini and OpenAI APIs<br>
+**Running it** Docker, Kubernetes, AWS, Git
